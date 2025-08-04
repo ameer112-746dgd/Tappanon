@@ -1,0 +1,58 @@
+# --- General ---
+# IDE/Editor specific files
+.vscode/
+.idea/
+*.swp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+
+# --- Python / Django Backend ---
+
+# Virtual environment folder
+backend/venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Django local database file
+backend/db.sqlite3
+
+# User-uploaded media files (in development)
+backend/media/
+
+# Collected static files for production
+backend/staticfiles/
+
+# Log files
+*.log
+
+# Environment variables file (IMPORTANT for secrets)
+# You should store your SECRET_KEY, database passwords, etc. in a .env file
+# and load them in settings.py. Never commit this file.
+backend/.env
+
+
+# --- React / Node.js Frontend ---
+
+# Node.js dependencies folder
+frontend/node_modules/
+
+# Production build output
+frontend/build/
+
+# Log files
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Environment variables file (IMPORTANT for secrets)
+# Used for storing API keys or other secrets for the frontend.
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
